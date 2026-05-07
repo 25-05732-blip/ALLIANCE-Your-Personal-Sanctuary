@@ -1,0 +1,65 @@
+{
+  "journal_entries": [
+    {
+      "date": "May 06, 2026  21:50",
+      "title": "PRESENTATION IN ADVANCE COMPROG",
+      "content": "- Review your code.\n-  Be confident!\n- Srudy the file handling, module, and GUI of your codes"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "PRESENTATION IN ACP",
+      "priority": "Medium ♡",
+      "due": "May 07, 2026",
+      "done": false
+    }
+  ],
+  "habits": {
+    "✿ Badminton": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true
+    ]
+  },
+  "goals": [
+    {
+      "title": "ITALY\n🇮🇹🍝",
+      "desc": "To visit the ancient roman architectures.",
+      "progress": 0,
+      "habit": "None"
+    }
+  ],
+  "reflections": [
+    {
+      "date": "May 06, 2026  22:09",
+      "answers": [
+        "- Icecream\n- Completing the tasks I have each day.\n- Time with friends",
+        "I  did a great job in activity presentation in Integral Calculus.",
+        "Talking to others, hahaha.",
+        "Tired :(("
+      ]
+    }
+  ],
+  "reminders": [
+    {
+      "title": "ACP_PRESENTATION",
+      "date": "May 07, 2026",
+      "time": "1:00 PM",
+      "repeat": "Daily",
+      "note": "Be confident, Jasmine!!"
+    }
+  ],
+  "events": [
+    {
+      "title": "ACP_PRESENTATION",
+      "date": "May 07, 2026",
+      "time": "1:00 PM",
+      "category": "Personal ✿",
+      "note": "Be confident, Jasmine!!!"
+    }
+  ]
+}
